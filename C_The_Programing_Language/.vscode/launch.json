@@ -1,0 +1,14 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceRoot}/chap1/main",
+            "cwd": "${workspaceFolder}",
+            "MIMode": "gdb",
+            "args": ["<", "${workspaceFolder}/chap1/test_file.txt"]
+        }
+    ]
+}
