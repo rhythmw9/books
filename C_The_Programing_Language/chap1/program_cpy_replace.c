@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-// This program copies input to output while replacing tabs with \t, backspaces with \b, backslashes with \\
+// This program copies input to output while replacing tabs with \t, backspaces with \b, backslashes with "\\"
 
 int main(void)
 {
