@@ -7,8 +7,7 @@
             "request": "launch",
             "program": "${workspaceRoot}/chap1/main",
             "cwd": "${workspaceFolder}",
-            "MIMode": "gdb",
-            "args": ["A    B"]
+            "MIMode": "gdb"
         }
     ]
 }
