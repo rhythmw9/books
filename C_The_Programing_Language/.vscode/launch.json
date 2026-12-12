@@ -8,7 +8,7 @@
             "program": "${workspaceRoot}/chap1/main",
             "cwd": "${workspaceFolder}",
             "MIMode": "gdb",
-            "args": ["<", "${workspaceFolder}/chap1/test_file.txt"]
+            "args": ["A    B"]
         }
     ]
 }
