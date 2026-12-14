@@ -7,7 +7,7 @@ int main(void)
     int c, i, numWhitespace, numOther;
     int numDigits[10];
 
-    i = numWhitespace = numOther = 0;
+    numWhitespace = numOther = 0;
     for(i = 0; i < 10; ++i)
     {
         numDigits[i] = 0;
@@ -18,7 +18,7 @@ int main(void)
         if((c >= '0') && (c <= '9'))
         {
             // c is a digit
-            ++numDigits[c - '0'];
+            ++numDigits[c - '0']; // convert c from a char into an int
         }
         else if((c == ' ') || (c == '\t') || (c == '\n'))
         {

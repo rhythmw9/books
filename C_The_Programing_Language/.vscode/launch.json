@@ -7,7 +7,9 @@
             "request": "launch",
             "program": "${workspaceRoot}/chap1/main",
             "cwd": "${workspaceFolder}",
-            "MIMode": "gdb"
+            "MIMode": "gdb",
+            "externalConsole": false,
+            "args": ["<", "${workspaceFolder}/chap1/test_file.txt"]
         }
     ]
 }
