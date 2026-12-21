@@ -30,7 +30,7 @@ int main(void)
 
 	if(maxLen > 0)
 	{
-		printf("Longest line: %s\n", maxLine);
+		printf("Longest line: %s", maxLine); // line already has a newline char
 		printf("The longest line has %d characters/bytes including any newlines (exluding the null terminating character)\n", maxLen);
 
 	}
@@ -66,7 +66,7 @@ int GetLine(char line[], int maxSize)
 	}
 
 	// add the null terminating character
-	line[i] == '\0';
+	line[i] = '\0';
 
 	return i;
 }
@@ -79,4 +79,7 @@ void Copy(char src[], char dst[])
 		dst[i] = src[i];
 		++i;
 	}
+
+	// null terminating char clean up
+	dst[i] = '\0';
 }
