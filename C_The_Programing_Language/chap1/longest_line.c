@@ -1,15 +1,14 @@
 #include <stdio.h>
 
-// This program reads in a set of text lines and prints the longest line
+/* This program reads in a set of text lines and prints the longest line */
 
 #define MAXLINE 1000
 
-
-// Function that reads one line of text at a time and returns the size of the line in characters /bytes
+/* Reads one line of text into line[] (keeping the '\n'), and returns the length of the line or 0 at EOF */
 int GetLine(char line[], int maxSize);
 
-// Function to copy one char array to another
-// is assumes dst is big enough for src
+
+/* Copies the characters in src[] into dst[], assumes dst[] is big enough for src */
 void Copy(char src[], char dst[]);
 
 int main(void)
