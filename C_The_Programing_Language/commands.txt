@@ -1,5 +1,0 @@
-gcc main.c -o main -Wall -Wextra -Werror -Wpedantic -g
-
-gcc -Wall -Wextra -Werror -Wpedantic -g main.c -o main
-
-gcc -Wall -Wextra -Werror -Wpedantic -fsanitize=address -g main.c -o main
